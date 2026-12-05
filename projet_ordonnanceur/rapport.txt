@@ -1,0 +1,18 @@
+
+=== Round Robin (quantum = 1) ===
+ID    Nom               Arrivee  Duree  Prio  Debut    Fin  Attente  Rotation
+----------------------------------------------------------------------------
+1     test                    1      1     1      1      2        0         1
+2     2                       2      2     7      2      4        0         2
+
+Diagramme de Gantt :
+| IDLE  | P1    | P2    |
+0       1       2       4
+
+Temps d'attente moyen   : 0.00
+Temps de rotation moyen : 1.50
+
+Temps d'attente moyen par priorite :
+Priorite   Processus    Attente moy.  
+1          1            0.00          
+7          1            0.00          
